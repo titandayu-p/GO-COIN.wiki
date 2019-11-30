@@ -1,0 +1,2 @@
+GO-COIN adalah sebuah permainan dimana kita harus membantu Andy untuk memasukkan koin yang terjatuh ke dalam celengan Andy.
+Kita diharuskan memasukkan koin secepatnya sebelum Mama Andy datang (waktu habis).
